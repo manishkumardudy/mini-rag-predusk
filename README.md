@@ -1,7 +1,11 @@
 # Mini RAG
 Paste text (or upload a .txt/.md file), ask a question, and get a grounded answer with citations.
 
-Live URL: TODO | Resume: TODO
+
+Live URL: https://mini-rag-predusk-one.vercel.app/
+
+Resume: https://drive.google.com/file/d/16lCEaO3lDYcuBrMpYa5BD7JVDpgiaLho/view?usp=sharing
+
 
 ## Architecture
 ```mermaid
