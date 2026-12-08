@@ -1,0 +1,10 @@
+:root { color-scheme: light dark; --accent: #2b4c9b; }
+* { box-sizing: border-box; }
+body { font: 16px/1.6 system-ui, sans-serif; margin: 0; }
+main { max-width: 68rem; margin: auto; padding: 1.5rem; }
+.columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 2rem; }
+input, textarea, button { font: inherit; width: 100%; padding: .6rem; margin-bottom: .6rem; border: 1px solid #8888; border-radius: 6px; }
+button { background: var(--accent); color: #fff; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+.answer, details p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.error { color: #d33; }

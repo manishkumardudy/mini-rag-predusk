@@ -1,0 +1,6 @@
+# Library rules
+The Greenfield Library is open from 9 am to 7 pm, Monday to Saturday. It is closed on Sunday.
+Members may borrow up to 4 books at a time for 14 days. A loan can be renewed once for 7 more days.
+The late fee is 5 rupees per book per day.
+# Membership
+Student membership costs 200 rupees per year. A college ID card is required.
